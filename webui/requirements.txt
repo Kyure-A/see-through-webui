@@ -14,7 +14,7 @@ pandas==2.3.3
 
 # --- HuggingFace stack ---
 transformers==5.0.0
-diffusers==0.37.0
+diffusers==0.38.0
 huggingface-hub==1.7.2
 tokenizers==0.22.2
 accelerate==1.13.0
