@@ -28,7 +28,7 @@ grad-cam==1.5.5
 
 # --- Inference utilities ---
 pycocotools==2.0.11
-psd-tools[composite]==1.14.2
+psd-tools[composite]==1.17.1
 tqdm==4.67.3
 colorama==0.4.6
 
