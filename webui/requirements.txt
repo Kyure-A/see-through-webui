@@ -13,7 +13,7 @@ einops==0.8.2
 pandas==2.3.3
 
 # --- HuggingFace stack ---
-transformers==5.0.0
+transformers==5.5.0
 diffusers==0.37.0
 huggingface-hub==1.7.2
 tokenizers==0.22.2
