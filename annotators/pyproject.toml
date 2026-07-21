@@ -11,7 +11,7 @@ dependencies = [
     "live2d-common",
     "numpy==2.2.6",
     "opencv-python==4.13.0.92",
-    "Pillow==12.1.1",
+    "Pillow==12.3.0",
     "torch>=2.8.0",
     "torchvision>=0.23.0",
     "einops==0.8.2",
